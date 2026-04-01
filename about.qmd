@@ -1,0 +1,11 @@
+---
+title: "About"
+---
+
+This site uses Quarto with Python notebooks/code chunks to produce reproducible reports as a website.
+
+Design goals:
+
+- lightweight project structure
+- easy local rendering
+- transparent publication from version control

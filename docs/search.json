@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "analysis/index.html",
+    "href": "analysis/index.html",
+    "title": "Analysis",
+    "section": "",
+    "text": "Analysis reports are listed below.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n01 - Data Check\n\n\nSimple example analysis page using Python code chunks.\n\n\n\n\n\nMar 27, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This site uses Quarto with Python notebooks/code chunks to produce reproducible reports as a website.\nDesign goals:\n\nlightweight project structure\neasy local rendering\ntransparent publication from version control"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "This repository is set up as a Quarto website project with a workflow inspired by workflowr:\n\nanalysis-first pages under analysis/\nreproducible execution via Quarto rendering\npublish-ready static site output in docs/\n\n\n\n\nAdd or edit analysis pages in analysis/.\nRun quarto render.\nCommit both source and rendered output (for transparent publishing).\nPublish with GitHub Pages using the included workflow."
+  },
+  {
+    "objectID": "index.html#typical-workflow",
+    "href": "index.html#typical-workflow",
+    "title": "Home",
+    "section": "",
+    "text": "Add or edit analysis pages in analysis/.\nRun quarto render.\nCommit both source and rendered output (for transparent publishing).\nPublish with GitHub Pages using the included workflow."
+  },
+  {
+    "objectID": "analysis/01-data-check.html",
+    "href": "analysis/01-data-check.html",
+    "title": "01 - Data Check",
+    "section": "",
+    "text": "Create a minimal reproducible analysis page."
+  },
+  {
+    "objectID": "analysis/01-data-check.html#goal",
+    "href": "analysis/01-data-check.html#goal",
+    "title": "01 - Data Check",
+    "section": "",
+    "text": "Create a minimal reproducible analysis page."
+  },
+  {
+    "objectID": "analysis/01-data-check.html#example-computation",
+    "href": "analysis/01-data-check.html#example-computation",
+    "title": "01 - Data Check",
+    "section": "Example computation",
+    "text": "Example computation\n\n\nCode\nimport pandas as pd\n\ndf = pd.DataFrame(\n    {\n        \"group\": [\"A\", \"A\", \"B\", \"B\"],\n        \"value\": [1.0, 2.5, 3.2, 4.1],\n    }\n)\n\ndf.groupby(\"group\", as_index=False)[\"value\"].mean()\n\n\n\n\n\n\n\n\n\ngroup\nvalue\n\n\n\n\n0\nA\n1.75\n\n\n1\nB\n3.65"
+  }
+]

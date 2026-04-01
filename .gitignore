@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Quarto internals
+.quarto/
+
+# macOS
+.DS_Store
+
+/.quarto/
+**/*.quarto_ipynb

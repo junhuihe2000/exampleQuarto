@@ -1,0 +1,18 @@
+---
+title: "Home"
+---
+
+# Workflowr-like Quarto Project (Python)
+
+This repository is set up as a Quarto website project with a workflow inspired by workflowr:
+
+- analysis-first pages under `analysis/`
+- reproducible execution via Quarto rendering
+- publish-ready static site output in `docs/`
+
+## Typical workflow
+
+1. Add or edit analysis pages in `analysis/`.
+2. Run `quarto render`.
+3. Commit both source and rendered output (for transparent publishing).
+4. Publish with GitHub Pages using the included workflow.

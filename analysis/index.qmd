@@ -1,0 +1,10 @@
+---
+title: "Analysis"
+listing:
+  contents:
+    - "*.qmd"
+  sort: "date desc"
+  type: default
+---
+
+Analysis reports are listed below.

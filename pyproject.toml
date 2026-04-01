@@ -1,0 +1,15 @@
+[project]
+name = "quarto-workflowr-python-site"
+version = "0.1.0"
+description = "Quarto website project with a workflowr-like analysis workflow in Python"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = [
+  "jupyter",
+  "pandas",
+  "numpy",
+  "matplotlib",
+]
+
+[tool.ruff]
+line-length = 100

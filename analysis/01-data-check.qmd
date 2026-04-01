@@ -1,0 +1,24 @@
+---
+title: "01 - Data Check"
+date: 2026-03-27
+description: "Simple example analysis page using Python code chunks."
+---
+
+## Goal
+
+Create a minimal reproducible analysis page.
+
+## Example computation
+
+```{python}
+import pandas as pd
+
+df = pd.DataFrame(
+    {
+        "group": ["A", "A", "B", "B"],
+        "value": [1.0, 2.5, 3.2, 4.1],
+    }
+)
+
+df.groupby("group", as_index=False)["value"].mean()
+```

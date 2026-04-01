@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - about.qmd
+    - analysis/*.qmd
+
+website:
+  title: "workflowr-style Quarto (Python)"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: analysis/index.qmd
+        text: Analysis
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: show
+
+execute:
+  freeze: auto
+  echo: true
+  warning: false
+  message: false
